@@ -1,0 +1,11 @@
+project: savantenvs/Tilengine
+target: tilemap
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tilemap/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_tilemap
+    libfuzzer: true
+    timeout: 10

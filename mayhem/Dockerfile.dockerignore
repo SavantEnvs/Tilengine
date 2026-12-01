@@ -1,0 +1,8 @@
+# Build context for mayhem/Dockerfile: the FULL repo incl. .git (the grader uses the history),
+# minus local build outputs of mayhem/build.sh. (Upstream's tracked build/ dir is kept.)
+mayhem/out/
+fuzz_*
+*.o
+*.a
+.DS_Store
+*.swp

@@ -1,0 +1,22 @@
+Sonic_md_fg1.tmx.rows 34
+Sonic_md_fg1.tmx.cols 480
+Sonic_md_fg1.tmx.tiles 352
+Sonic_md_fg1.tmx.frame 22ee558f
+smw_foreground.tmx.rows 18
+smw_foreground.tmx.cols 82
+smw_foreground.tmx.tiles 64
+smw_foreground.tmx.frame 3890a20c
+map.tmx.rows 25
+map.tmx.cols 160
+map.tmx.tiles 240
+map.tmx.frame 46478216
+bitmap.w 320
+bitmap.h 192
+bitmap.bpp 8
+bitmap.pixels 7fdb6e5c
+props.tsx.tiles 7
+atlas.sprite0 37x39
+atlas.find 1
+smw_sprite.sprite1 16x32
+sqx.count 1
+sqx.seq0 seq_water 1

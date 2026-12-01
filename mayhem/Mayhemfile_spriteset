@@ -1,0 +1,11 @@
+project: savantenvs/Tilengine
+target: spriteset
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/spriteset/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_spriteset
+    libfuzzer: true
+    timeout: 10
